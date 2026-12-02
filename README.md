@@ -57,7 +57,7 @@ Website BNET Academy/
 | `02-jembatan_praktisi-mengajar_opsiA.jpg` | Praktisi industri mengajar langsung di ruang kelas |
 | ✅ `02-jembatan_csr-esg.png` | Program CSR dan ESG dengan dampak terukur (foto "1 miliar" dari Bu Zulfah) |
 | ✅ `02-jembatan_sertifikasi.png` | Sertifikasi internasional yang diakui secara global |
-| `02-jembatan_portofolio_opsiA.jpg` | Portofolio project nyata sebelum lulus |
+| ✅ `02-jembatan_portofolio_opsiA.jpg` | Portofolio project nyata sebelum lulus |
 | `02-jembatan_upskilling-guru_opsiA.jpg` | Upskilling guru dengan standar industri |
 | ✅ `02-jembatan_lms.png` | Belajar-mengajar lebih rapi lewat LMS sekolah |
 | `02-jembatan_penempatan-kerja_opsiA.jpg` | Jalur penempatan kerja setelah lulus |
