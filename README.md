@@ -87,7 +87,7 @@ Website BNET Academy/
 ### 05-ready/ ("Ready." + tombol Tonton cerita)
 | Nama file | Dipakai di |
 |---|---|
-| `05-ready_video_opsiA.mp4` | Video "Tonton cerita" (pakai video existing, dibuat landscape) |
+| ✅ `05-ready_video_opsiA.mp4` | Video "Tonton cerita". **Pakai file yang sama dengan hero: `01-hero/01-hero_video-bg_opsiA.mp4`** (video Tefa SMKN 1 Plered), tidak diduplikat biar repo tidak berat |
 | `05-ready_kolase-1_opsiA.jpg` s.d. `05-ready_kolase-4_opsiA.jpg` | 4 foto kecil di sekitar video |
 
 ### 06-program-sekolah/ ("School Digital Builder")
