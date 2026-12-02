@@ -2,6 +2,8 @@
 
 Foto, video, dan logo untuk website BNET Academy (dev: https://bnet.andikadevs.space).
 
+**Tanda ✅ = file sudah ada di repo.** Yang belum ada tanda berarti masih dicari.
+
 Daftar logo sekolah partner: [03-trusted-by/school-partner/DAFTAR-LOGO.md](03-trusted-by/school-partner/DAFTAR-LOGO.md)
 
 Developer cukup cari **nama file** di tabel bawah untuk tahu foto itu dipasang di mana.
@@ -46,18 +48,18 @@ Website BNET Academy/
 ### 01-hero/ ("Siap kerja, bersama industri.")
 | Nama file | Dipakai di |
 |---|---|
-| `01-hero_video-bg_opsiA.mp4` / `_opsiB.mp4` | Video background paling atas |
+| ✅ `01-hero_video-bg_opsiA.mp4` / `_opsiB.mp4` | Video background paling atas |
 
 ### 02-jembatan/ ("Kami membangun jembatan nyata antara sekolah dan industri")
 | Nama file | Kartu |
 |---|---|
 | `02-jembatan_kurikulum_opsiA.jpg` | Kurikulum SMK yang selaras dengan kebutuhan industri |
 | `02-jembatan_praktisi-mengajar_opsiA.jpg` | Praktisi industri mengajar langsung di ruang kelas |
-| `02-jembatan_csr-esg_opsiA.jpg` | Program CSR dan ESG dengan dampak terukur (foto "1 miliar" dari Bu Zulfah) |
-| `02-jembatan_sertifikasi_opsiA.jpg` | Sertifikasi internasional yang diakui secara global |
+| ✅ `02-jembatan_csr-esg.png` | Program CSR dan ESG dengan dampak terukur (foto "1 miliar" dari Bu Zulfah) |
+| ✅ `02-jembatan_sertifikasi.png` | Sertifikasi internasional yang diakui secara global |
 | `02-jembatan_portofolio_opsiA.jpg` | Portofolio project nyata sebelum lulus |
 | `02-jembatan_upskilling-guru_opsiA.jpg` | Upskilling guru dengan standar industri |
-| `02-jembatan_lms_opsiA.jpg` | Belajar-mengajar lebih rapi lewat LMS sekolah |
+| ✅ `02-jembatan_lms.png` | Belajar-mengajar lebih rapi lewat LMS sekolah |
 | `02-jembatan_penempatan-kerja_opsiA.jpg` | Jalur penempatan kerja setelah lulus |
 
 *(masing-masing juga ada `_opsiB.jpg`)*
@@ -65,11 +67,11 @@ Website BNET Academy/
 ### 03-trusted-by/ ("Dipercaya SMK mitra")
 | Nama file | Isi |
 |---|---|
-| `school-partner/03-school_smkn-1-karawang.png` | Logo sekolah partner, satu file per sekolah (±14, data dari Atika) |
+| ✅ `school-partner/03-school_smkn-1-karawang.png` | Logo sekolah partner, satu file per sekolah. **59 dari 61 sudah ada**, belum: SMK PGRI Klari, SMKN 1 Tempel (lihat DAFTAR-LOGO.md) |
 | `company-partner/03-company_nama-perusahaan.png` | Logo perusahaan partner |
-| `government-partner/03-gov_kemendikdasmen.png` | Kemendikdasmen |
-| `government-partner/03-gov_direktorat-smk.png` | Direktorat SMK |
-| `government-partner/03-gov_lpdp.png` | LPDP |
+| ✅ `government-partner/03-gov_kemendikdasmen.png` | Kemendikdasmen |
+| ✅ `government-partner/03-gov_direktorat-smk.png` | Direktorat SMK |
+| ✅ `government-partner/03-gov_lpdp.png` | LPDP |
 
 *(logo tidak pakai opsi A/B)*
 
@@ -77,8 +79,8 @@ Website BNET Academy/
 | Nama file | Tab |
 |---|---|
 | `04-impact_01-the-scale_opsiA.jpg` | The scale: 14.185 SMK di Indonesia |
-| `04-impact_02-the-gap_opsiA.jpg` | The gap: 5 juta siswa SMK (tambah foto siswa kita) |
-| `04-impact_03-our-bridge_opsiA.jpg` | Our bridge: siswa & guru aktif |
+| ✅ `04-impact_02-the-gap_opsiA.jpg` | The gap: 5 juta siswa SMK (tambah foto siswa kita) |
+| ✅ `04-impact_03-our-bridge_opsiA.jpg` | Our bridge: siswa & guru aktif |
 | `04-impact_04-the-result_opsiA.jpg` | The result: alumni langsung kerja |
 | `04-impact_05-the-network_opsiA.jpg` | The network: mitra |
 
@@ -94,7 +96,7 @@ Website BNET Academy/
 | `06-program_kelas-industri_opsiA.jpg` | Kelas Industri |
 | `06-program_school-partner_opsiA.jpg` | BNET Academy School Partner (pengganti Sekolah Binaan) |
 | `06-program_superlab_opsiA.jpg` | Superlab |
-| `06-program_teaching-factory_opsiA.jpg` | Teaching Factory |
+| ✅ `06-program_teaching-factory_opsiA.jpg` | Teaching Factory |
 | `06-program_business-center_opsiA.jpg` | Business Center (baru) |
 
 *(Kelas Binaan dihapus, tidak perlu foto)*
