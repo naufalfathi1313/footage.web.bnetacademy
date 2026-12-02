@@ -96,7 +96,7 @@ Website BNET Academy/
 | `06-program_kelas-industri_opsiA.jpg` | Kelas Industri |
 | `06-program_school-partner_opsiA.jpg` | BNET Academy School Partner (pengganti Sekolah Binaan) |
 | `06-program_superlab_opsiA.jpg` | Superlab |
-| ✅ `06-program_teaching-factory_opsiA.jpg` | Teaching Factory |
+| ✅ `06-program_teaching-factory_opsiA.jpg` / ✅ `_opsiB.jpg` | Teaching Factory |
 | `06-program_business-center_opsiA.jpg` | Business Center (baru) |
 
 *(Kelas Binaan dihapus, tidak perlu foto)*
