@@ -62,8 +62,6 @@ Website BNET Academy/
 | ✅ `02-jembatan_lms.png` | Belajar-mengajar lebih rapi lewat LMS sekolah |
 | `02-jembatan_penempatan-kerja_opsiA.jpg` | Jalur penempatan kerja setelah lulus |
 
-*(masing-masing juga ada `_opsiB.jpg`)*
-
 ### 03-trusted-by/ ("Dipercaya SMK mitra")
 | Nama file | Isi |
 |---|---|
@@ -72,8 +70,6 @@ Website BNET Academy/
 | ✅ `government-partner/03-gov_kemendikdasmen.png` | Kemendikdasmen |
 | ✅ `government-partner/03-gov_direktorat-smk.png` | Direktorat SMK |
 | ✅ `government-partner/03-gov_lpdp.png` | LPDP |
-
-*(logo tidak pakai opsi A/B)*
 
 ### 04-impact/ ("Angka yang membuat kami terus bergerak", 5 tab)
 | Nama file | Tab |
@@ -99,8 +95,6 @@ Website BNET Academy/
 | ✅ `06-program_teaching-factory_opsiA.jpg` / ✅ `_opsiB.jpg` | Teaching Factory |
 | `06-program_business-center_opsiA.jpg` | Business Center (baru) |
 
-*(Kelas Binaan dihapus, tidak perlu foto)*
-
 ### 07-keunggulan/ ("Tujuh alasan memilih BNET Academy")
 | Nama file | Alasan |
 |---|---|
@@ -111,8 +105,6 @@ Website BNET Academy/
 | `07-keunggulan_05-teaching-factory_opsiA.jpg` | Model belajar Teaching Factory di sekolah |
 | `07-keunggulan_06-upskilling-guru_opsiA.jpg` | Upskilling guru terstandar industri |
 | `07-keunggulan_07-kewirausahaan_opsiA.jpg` | Program kewirausahaan dan bisnis |
-
-*(Bu Zulfah minta 7–10 foto; kalau lebih, lanjut `08-…`, `09-…`, `10-…`)*
 
 ### 08-job-connect/ ("Dari kelas, ke dunia kerja")
 | Nama file | Isi |
@@ -130,4 +122,3 @@ Website BNET Academy/
 |---|---|
 | `10-mitra_segmen_nama-mitra.png` | Logo mitra per segmen, contoh `10-mitra_hospitality_mercure.png`, `10-mitra_hospitality_resinda.png`, `10-mitra_rumah-sakit_rs-izza.png` |
 
-*(Section Peta dan Dokumentasi Kelas Industri sudah oke, tidak perlu folder)*
