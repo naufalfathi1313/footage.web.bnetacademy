@@ -70,6 +70,8 @@ Website BNET Academy/
 | ✅ `government-partner/03-gov_kemendikdasmen.png` | Kemendikdasmen |
 | ✅ `government-partner/03-gov_direktorat-smk.png` | Direktorat SMK |
 | ✅ `government-partner/03-gov_lpdp.png` | LPDP |
+| `government-partner/03-gov_mitras-dudi.png` | Mitras DUDI |
+| `government-partner/03-gov_disdik-jabar.png` | Dinas Pendidikan Jawa Barat |
 
 ### 04-impact/ ("Angka yang membuat kami terus bergerak", 5 tab)
 | Nama file | Tab |
